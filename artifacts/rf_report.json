@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "config": {
+    "dataset_name": "iris",
+    "model_name": "rf",
+    "metric_name": "f1_macro",
+    "test_size": 0.2,
+    "random_state": 123,
+    "output_path": "artifacts/rf_report.json"
+  },
+  "model": "rf",
+  "metric": "f1_macro",
+  "metric_value": 0.9327
+}
